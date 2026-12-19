@@ -1,0 +1,62 @@
+
+# 🌦️ IoT Weather Monitoring System
+
+## 📌 Project Overview
+
+An IoT-based weather monitoring system developed using NodeMCU ESP8266 to collect and monitor environmental data through multiple sensors.
+
+The collected information can be viewed remotely using the Blynk IoT platform.
+
+## 🎯 Objectives
+
+- Monitor temperature and humidity.
+- Measure atmospheric pressure.
+- Detect light intensity.
+- Detect rainfall.
+- Display sensor readings remotely.
+
+## 🛠️ Components Used
+
+| Component | Purpose |
+|---|---|
+| NodeMCU ESP8266 | Main controller |
+| DHT11 | Temperature and humidity |
+| BMP180 | Atmospheric pressure |
+| LDR | Light intensity |
+| Rain Sensor | Rain detection |
+| Blynk IoT | Remote monitoring |
+
+## ⚙️ Technologies Used
+
+- Embedded C / Arduino IDE
+- ESP8266 Wi-Fi
+- Blynk IoT Platform
+- Sensor Interfacing
+
+## 🔄 Working Principle
+
+1. Sensors collect environmental information.
+2. NodeMCU ESP8266 reads the sensor data.
+3. The ESP8266 connects to Wi-Fi.
+4. Sensor readings are sent to the Blynk platform.
+5. Users can monitor the readings remotely.
+
+## 📊 Expected Output
+
+- Temperature and humidity readings.
+- Atmospheric pressure values.
+- Light intensity readings.
+- Rain detection status.
+- Remote monitoring dashboard.
+
+## 🚀 Future Improvements
+
+- Add weather forecasting.
+- Store historical sensor data.
+- Add alerts for rainfall.
+- Improve dashboard visualization.
+
+## 👩‍💻 Author
+
+Vaibhavi  
+B.Tech – Electronics and Communication Engineering
