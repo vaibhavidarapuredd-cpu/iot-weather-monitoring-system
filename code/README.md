@@ -13,7 +13,7 @@ It displays environmental parameters using simulated sensor data through an inte
 - Temperature monitoring
 - Humidity monitoring
 - Atmospheric pressure monitoring
-- - Light condition detection using LDR sensor
+- Light condition detection using LDR sensor
 - Rain detection
 - Interactive dashboard
 - Historical weather graphs
@@ -51,7 +51,7 @@ iot-weather-monitoring-system/
 |---|---|
 | DHT11 | Temperature and Humidity |
 | BMP180 | Atmospheric Pressure |
-| LDR | Light Intensity |
+| LDR | Light condition detection |
 | Rain Sensor | Rain Detection |
 
 ## ▶️ How to Run
