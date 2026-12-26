@@ -40,14 +40,16 @@ The collected information can be viewed remotely using the Blynk IoT platform.
 3. The ESP8266 connects to Wi-Fi.
 4. Sensor readings are sent to the Blynk IoT platform.
 5. Users can monitor the sensor readings remotely through the Blynk platform.
+   
 ## 📊 Expected Output
 
-- Temperature and humidity readings.
-- Atmospheric pressure values.
-- Light intensity readings.
-- Rain detection status.
-- Remote monitoring dashboard.
-
+- Temperature readings in °C.
+- Humidity readings in percentage (%).
+- Atmospheric pressure readings in hPa.
+- Digital light condition status from the LDR sensor.
+- Rain detection status from the rain sensor.
+- Remote sensor monitoring through the Blynk IoT platform.
+  
 ## 🚀 Future Improvements
 
 - Add weather forecasting.
