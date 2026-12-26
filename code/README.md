@@ -13,7 +13,7 @@ It displays environmental parameters using simulated sensor data through an inte
 - Temperature monitoring
 - Humidity monitoring
 - Atmospheric pressure monitoring
-- Light intensity monitoring
+- - Light condition detection using LDR sensor
 - Rain detection
 - Interactive dashboard
 - Historical weather graphs
