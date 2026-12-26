@@ -35,12 +35,11 @@ The collected information can be viewed remotely using the Blynk IoT platform.
 
 ## 🔄 Working Principle
 
-1. Sensors collect environmental information.
-2. NodeMCU ESP8266 reads the sensor data.
+1. Sensors collect environmental data such as temperature, humidity, pressure, light condition, and rain status.
+2. The NodeMCU ESP8266 reads the sensor values.
 3. The ESP8266 connects to Wi-Fi.
-4. Sensor readings are sent to the Blynk platform.
-5. Users can monitor the readings remotely.
-
+4. Sensor readings are sent to the Blynk IoT platform.
+5. Users can monitor the sensor readings remotely through the Blynk platform.
 ## 📊 Expected Output
 
 - Temperature and humidity readings.
