@@ -3,9 +3,11 @@
 
 ## 📌 Project Overview
 
-An IoT-based weather monitoring system developed using NodeMCU ESP8266 to collect and monitor environmental data through multiple sensors.
+An IoT-based weather monitoring project using NodeMCU ESP8266, environmental sensors, Python, and Streamlit.
 
-The collected information can be viewed remotely using the Blynk IoT platform.
+The hardware component collects sensor readings and sends them to the Blynk IoT platform.
+
+The Python-based dashboard currently uses simulated sensor data stored in a CSV file to display environmental readings and trends through Streamlit.
 
 ## 🎯 Objectives
 
