@@ -59,6 +59,10 @@ The Python-based dashboard currently uses simulated sensor data stored in a CSV 
 - Add alerts for rainfall.
 - Improve dashboard visualization.
 
+## 📐 System Architecture
+
+View the complete [System Architecture](architecture.md) documentation to understand the hardware and dashboard workflows.
+
 ## 👩‍💻 Author
 
 Vaibhavi  
