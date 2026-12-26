@@ -11,7 +11,7 @@ The collected information can be viewed remotely using the Blynk IoT platform.
 
 - Monitor temperature and humidity.
 - Measure atmospheric pressure.
-- Detect light intensity.
+- Light condition detection using LDR sensor
 - Detect rainfall.
 - Display sensor readings remotely.
 
@@ -22,7 +22,7 @@ The collected information can be viewed remotely using the Blynk IoT platform.
 | NodeMCU ESP8266 | Main controller |
 | DHT11 | Temperature and humidity |
 | BMP180 | Atmospheric pressure |
-| LDR | Light intensity |
+| LDR | Light condition detection |
 | Rain Sensor | Rain detection |
 | Blynk IoT | Remote monitoring |
 
